@@ -1,0 +1,290 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body>
+ <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>My Personal Portfolio</title>
+</head>
+
+<body class="bg-stone-50 font-sans text-gray-900">
+    <header class="flex w-full flex-col items-start justify-between gap-4 bg-white px-[3%] py-4 md:flex-row md:items-center">
+        <a class="text-xl font-bold text-violet-600" href="#home">Gobikashan</a>
+        <nav aria-label="Main navigation">
+            <ul class="flex flex-wrap gap-x-4 gap-y-2 text-sm md:gap-5">
+                <li><a class="transition-colors hover:text-violet-700" href="#home">Home</a></li>
+                <li><a class="transition-colors hover:text-violet-700" href="#about">About</a></li>
+                <li><a class="transition-colors hover:text-violet-700" href="#skills">Skills</a></li>
+                <li><a class="transition-colors hover:text-violet-700" href="#experience">Experience</a></li>
+                <li><a class="transition-colors hover:text-violet-700" href="#services">Services</a></li>
+                <li><a class="transition-colors hover:text-violet-700" href="#blog">Blog</a></li>
+                <li><a class="transition-colors hover:text-violet-700" href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="flex min-h-[480px] items-center justify-center bg-linear-to-br from-purple-400 to-purple-950 px-[5%] py-12"
+            id="home">
+            <div class="grid w-full max-w-[1050px] grid-cols-1 items-center gap-10 text-center md:grid-cols-2 md:text-left xl:grid-cols-[1.2fr_1fr]">
+                <div>
+                    <h1 class="mb-4 text-3xl leading-relaxed font-bold text-white xl:text-[38px]">Hi, I'm <span class="text-yellow-300">Gobikashan</span></h1>
+                    <p class="mb-6 text-sm text-white">Full Stack Developer | Web Developer | Tech Enthusiast</p>
+                    <div class="flex flex-wrap justify-center gap-4 md:justify-start">
+                        <a class="rounded-full bg-white px-6 py-3 text-sm text-purple-900 transition-colors hover:bg-purple-100"
+                            href="#contact">Hire Me</a>
+                        <a class="rounded-full border border-white px-6 py-3 text-sm text-white transition-colors hover:bg-white hover:text-purple-900"
+                            href="#services">My Services</a>
+                    </div>
+                </div>
+                <div class="flex justify-center">
+                    <img class="h-[200px] w-[200px] rounded-full border-8 border-purple-300 object-cover transition-transform duration-300 hover:scale-105 md:h-[230px] md:w-[230px] xl:h-[280px] xl:w-[280px]"
+                        src="assets/WhatsApp Image 2026-11-17 at 12.35.49.jpeg" alt="image">
+                </div>
+            </div>
+        </section>
+
+        <section class="px-[2%] py-16" id="about">
+            <div class="mb-10 text-center">
+                <h2 class="text-2xl font-bold">About Me</h2>
+                <span class="mx-auto mt-3 block h-0.5 w-12 bg-indigo-600"></span>
+            </div>
+            <div class="grid items-center gap-8 xl:grid-cols-[1.2fr_1fr]">
+                <div class="grid gap-4 text-justify text-sm leading-7 text-gray-600">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Neque ratione, sed debitis officia quibusdam sequi praesentium ullam? Facilis voluptates, obcaecati repellat nam aut quos cum voluptate magnam fuga sint natus! Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consequuntur, nemo dolore distinctio natus voluptates dicta dolorem. Totam est illo adipisci neque assumenda nisi eos quam, quo recusandae, cupiditate, aperiam possimus!</p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam repudiandae omnis ex architecto. Quasi rerum dolorem officiis recusandae totam doloribus at ullam nemo, perspiciatis nobis expedita voluptates dicta vero temporibus? Lorem ipsum dolor sit, amet consectetur adipisicing elit. Totam nisi dolores optio blanditiis esse. Harum, consectetur ratione veritatis, illo ut maiores, iure quod eos adipisci facere voluptates soluta perferendis totam.</p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed labore ad fuga voluptatum atque error! Rerum voluptatum temporibus aperiam dolorum? Rem eligendi possimus odit odio placeat aperiam hic. Explicabo, officiis! Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores harum omnis repellat eum quia ipsam soluta saepe facere dicta laudantium sit porro quos quasi quibusdam, fuga beatae velit consequuntur! Atque!</p>
+                </div>
+                <div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
+                    <div class="flex min-h-[120px] flex-col items-center justify-center rounded-lg bg-purple-950 px-2 py-5 text-center text-white">
+                        <h3 class="mb-2 text-2xl font-bold">5+</h3>
+                        <p class="text-xs">Years Experience</p>
+                    </div>
+                    <div class="flex min-h-[120px] flex-col items-center justify-center rounded-lg bg-purple-950 px-2 py-5 text-center text-white">
+                        <h3 class="mb-2 text-2xl font-bold">10+</h3>
+                        <p class="text-xs">Projects Completed</p>
+                    </div>
+                    <div class="flex min-h-[120px] flex-col items-center justify-center rounded-lg bg-purple-950 px-2 py-5 text-center text-white">
+                        <h3 class="mb-2 text-2xl font-bold">8+</h3>
+                        <p class="text-xs">Satisfied Clients</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="px-[2%] py-16" id="skills">
+            <div class="mb-10 text-center">
+                <h2 class="text-2xl font-bold">Skills &amp; Technologies</h2>
+                <span class="mx-auto mt-3 block h-0.5 w-12 bg-indigo-600"></span>
+            </div>
+            <div class="grid grid-cols-1 gap-4 p-4 text-center sm:grid-cols-2 xl:grid-cols-4">
+                <div class="bg-white p-4">
+                    <div class="text-3xl text-purple-950"><i class="fa-brands fa-php" aria-hidden="true"></i></div>
+                    <h3 class="mt-2 font-semibold">HTML</h3>
+                    <p class="mt-1 text-sm text-gray-600">Advance level</p>
+                    <div class="mt-4 h-2.5 rounded-full bg-gray-100"><div class="h-full w-[40%] rounded-full bg-purple-700"></div></div>
+                </div>
+                <div class="bg-white p-4">
+                    <div class="text-3xl text-purple-950"><i class="fa-brands fa-php" aria-hidden="true"></i></div>
+                    <h3 class="mt-2 font-semibold">HTML</h3>
+                    <p class="mt-1 text-sm text-gray-600">Advance level</p>
+                    <div class="mt-4 h-2.5 rounded-full bg-gray-100"><div class="h-full w-1/2 rounded-full bg-purple-700"></div></div>
+                </div>
+                <div class="bg-white p-4">
+                    <div class="text-3xl text-purple-950"><i class="fa-brands fa-php" aria-hidden="true"></i></div>
+                    <h3 class="mt-2 font-semibold">HTML</h3>
+                    <p class="mt-1 text-sm text-gray-600">Advance level</p>
+                    <div class="mt-4 h-2.5 rounded-full bg-gray-100"><div class="h-full w-[70%] rounded-full bg-purple-700"></div></div>
+                </div>
+                <div class="bg-white p-4">
+                    <div class="text-3xl text-purple-950"><i class="fa-brands fa-php" aria-hidden="true"></i></div>
+                    <h3 class="mt-2 font-semibold">HTML</h3>
+                    <p class="mt-1 text-sm text-gray-600">Advance level</p>
+                    <div class="mt-4 h-2.5 rounded-full bg-gray-100"><div class="h-full w-3/4 rounded-full bg-purple-700"></div></div>
+                </div>
+                <div class="bg-white p-4">
+                    <div class="text-3xl text-purple-950"><i class="fa-brands fa-php" aria-hidden="true"></i></div>
+                    <h3 class="mt-2 font-semibold">HTML</h3>
+                    <p class="mt-1 text-sm text-gray-600">Advance level</p>
+                    <div class="mt-4 h-2.5 rounded-full bg-gray-100"><div class="h-full w-3/4 rounded-full bg-purple-700"></div></div>
+                </div>
+                <div class="bg-white p-4">
+                    <div class="text-3xl text-purple-950"><i class="fa-brands fa-php" aria-hidden="true"></i></div>
+                    <h3 class="mt-2 font-semibold">HTML</h3>
+                    <p class="mt-1 text-sm text-gray-600">Advance level</p>
+                    <div class="mt-4 h-2.5 rounded-full bg-gray-100"><div class="h-full w-[90%] rounded-full bg-purple-700"></div></div>
+                </div>
+                <div class="bg-white p-4">
+                    <div class="text-3xl text-purple-950"><i class="fa-brands fa-php" aria-hidden="true"></i></div>
+                    <h3 class="mt-2 font-semibold">HTML</h3>
+                    <p class="mt-1 text-sm text-gray-600">Advance level</p>
+                    <div class="mt-4 h-2.5 rounded-full bg-gray-100"><div class="h-full w-3/5 rounded-full bg-purple-700"></div></div>
+                </div>
+                <div class="bg-white p-4">
+                    <div class="text-3xl text-purple-950"><i class="fa-brands fa-php" aria-hidden="true"></i></div>
+                    <h3 class="mt-2 font-semibold">HTML</h3>
+                    <p class="mt-1 text-sm text-gray-600">Advance level</p>
+                    <div class="mt-4 h-2.5 rounded-full bg-gray-100"><div class="h-full w-[90%] rounded-full bg-purple-700"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="px-5 py-16" id="experience">
+            <div class="mb-10 text-center">
+                <h2 class="text-2xl font-bold">Experience Timeline</h2>
+                <span class="mx-auto mt-3 block h-0.5 w-12 bg-indigo-600"></span>
+            </div>
+            <div class="relative mx-auto max-w-5xl">
+                <div class="absolute bottom-0 left-2 top-0 w-0.5 -translate-x-1/2 bg-indigo-500 md:left-1/2"></div>
+                <div class="relative mb-8 pl-10 md:mb-0 md:w-1/2 md:pb-8 md:pl-0 md:pr-10 md:text-right">
+                    <span class="absolute left-2 top-7 z-10 size-4 -translate-x-1/2 rounded-full border-2 border-purple-800 bg-white after:absolute after:left-1/2 after:top-1/2 after:size-2 after:-translate-x-1/2 after:-translate-y-1/2 after:rounded-full after:bg-purple-800 md:left-auto md:right-0 md:translate-x-1/2"></span>
+                    <div class="rounded-xl bg-white p-6 shadow-sm">
+                        <h3 class="mb-2 text-base font-semibold">Senior Laravel Developer</h3>
+                        <span class="text-sm text-gray-600">2020 - present</span>
+                        <p class="mt-2 text-sm leading-relaxed text-gray-600">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sentium harum ipsa?</p>
+                    </div>
+                </div>
+                <div class="relative mb-8 pl-10 md:mb-0 md:ml-auto md:w-1/2 md:pb-8 md:pl-10">
+                    <span class="absolute left-2 top-7 z-10 size-4 -translate-x-1/2 rounded-full border-2 border-purple-800 bg-white after:absolute after:left-1/2 after:top-1/2 after:size-2 after:-translate-x-1/2 after:-translate-y-1/2 after:rounded-full after:bg-purple-800 md:left-0"></span>
+                    <div class="rounded-xl bg-white p-6 shadow-sm">
+                        <h3 class="mb-2 text-base font-semibold">Job Title 1</h3>
+                        <span class="text-sm text-gray-600">Company Name 1</span>
+                        <p class="mt-2 text-sm leading-relaxed text-gray-600">Duration 1</p>
+                    </div>
+                </div>
+                <div class="relative pl-10 md:w-1/2 md:pl-0 md:pr-10 md:text-right">
+                    <span class="absolute left-2 top-7 z-10 size-4 -translate-x-1/2 rounded-full border-2 border-purple-800 bg-white after:absolute after:left-1/2 after:top-1/2 after:size-2 after:-translate-x-1/2 after:-translate-y-1/2 after:rounded-full after:bg-purple-800 md:left-auto md:right-0 md:translate-x-1/2"></span>
+                    <div class="rounded-xl bg-white p-6 shadow-sm">
+                        <h3 class="mb-2 text-base font-semibold">Job Title 1</h3>
+                        <span class="text-sm text-gray-600">Company Name 1</span>
+                        <p class="mt-2 text-sm leading-relaxed text-gray-600">Duration 1</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="px-[2%] py-16" id="services">
+            <div class="mb-10 text-center">
+                <h2 class="text-2xl font-bold">Services Offered</h2>
+                <span class="mx-auto mt-3 block h-0.5 w-12 bg-indigo-600"></span>
+            </div>
+            <div class="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
+                <div class="flex flex-col items-center gap-4 rounded-lg border border-gray-100 bg-white px-5 py-8 text-center transition hover:-translate-y-1 hover:shadow-lg">
+                    <div class="grid h-10 w-14 place-items-center text-4xl font-bold text-purple-950"><i class="fa-brands fa-php" aria-hidden="true"></i></div>
+                    <h3 class="text-base font-semibold">Web Development</h3>
+                    <p class="text-sm leading-relaxed text-gray-600">Building responsive and modern websites using HTML, CSS, and JavaScript.</p>
+                </div>
+                <div class="flex flex-col items-center gap-4 rounded-lg border border-gray-100 bg-white px-5 py-8 text-center transition hover:-translate-y-1 hover:shadow-lg">
+                    <div class="grid h-10 w-14 place-items-center text-4xl font-bold text-purple-950"><i class="fa-brands fa-php" aria-hidden="true"></i></div>
+                    <h3 class="text-base font-semibold">Web Development</h3>
+                    <p class="text-sm leading-relaxed text-gray-600">Building responsive and modern websites using HTML, CSS, and JavaScript.</p>
+                </div>
+                <div class="flex flex-col items-center gap-4 rounded-lg border border-gray-100 bg-white px-5 py-8 text-center transition hover:-translate-y-1 hover:shadow-lg">
+                    <div class="grid h-10 w-14 place-items-center text-4xl font-bold text-purple-950"><i class="fa-brands fa-php" aria-hidden="true"></i></div>
+                    <h3 class="text-base font-semibold">Web Development</h3>
+                    <p class="text-sm leading-relaxed text-gray-600">Building responsive and modern websites using HTML, CSS, and JavaScript.</p>
+                </div>
+                <div class="flex flex-col items-center gap-4 rounded-lg border border-gray-100 bg-white px-5 py-8 text-center transition hover:-translate-y-1 hover:shadow-lg">
+                    <div class="grid h-10 w-14 place-items-center text-4xl font-bold text-purple-950"><i class="fa-brands fa-php" aria-hidden="true"></i></div>
+                    <h3 class="text-base font-semibold">Web Development</h3>
+                    <p class="text-sm leading-relaxed text-gray-600">Building responsive and modern websites using HTML, CSS, and JavaScript.</p>
+                </div>
+                <div class="flex flex-col items-center gap-4 rounded-lg border border-gray-100 bg-white px-5 py-8 text-center transition hover:-translate-y-1 hover:shadow-lg">
+                    <div class="grid h-10 w-14 place-items-center text-4xl font-bold text-purple-950"><i class="fa-brands fa-php" aria-hidden="true"></i></div>
+                    <h3 class="text-base font-semibold">Web Development</h3>
+                    <p class="text-sm leading-relaxed text-gray-600">Building responsive and modern websites using HTML, CSS, and JavaScript.</p>
+                </div>
+                <div class="flex flex-col items-center gap-4 rounded-lg border border-gray-100 bg-white px-5 py-8 text-center transition hover:-translate-y-1 hover:shadow-lg">
+                    <div class="grid h-10 w-14 place-items-center text-4xl font-bold text-purple-950"><i class="fa-brands fa-php" aria-hidden="true"></i></div>
+                    <h3 class="text-base font-semibold">Web Development</h3>
+                    <p class="text-sm leading-relaxed text-gray-600">Building responsive and modern websites using HTML, CSS, and JavaScript.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="px-[2%] py-16" id="blog">
+            <div class="mb-10 text-center">
+                <h2 class="text-2xl font-bold">Latest From Blog</h2>
+                <span class="mx-auto mt-3 block h-0.5 w-12 bg-indigo-600"></span>
+            </div>
+            <p class="mb-6 text-center text-sm text-gray-600">What I blog for tutorials</p>
+            <div class="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
+                <article class="overflow-hidden rounded-xl border border-gray-100 bg-white">
+                    <div class="grid min-h-[150px] place-items-center bg-purple-950 text-4xl font-bold text-white"><i class="fa-brands fa-php" aria-hidden="true"></i></div>
+                    <div class="p-6">
+                        <h3 class="mb-2 text-base font-semibold">Laravel Best Practices</h3>
+                        <p class="mb-4 text-sm text-gray-600">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                        <a class="text-sm text-violet-600 hover:text-violet-800" href="#">Read More</a>
+                    </div>
+                </article>
+                <article class="overflow-hidden rounded-xl border border-gray-100 bg-white">
+                    <div class="grid min-h-[150px] place-items-center bg-purple-950 text-4xl font-bold text-white"><i class="fa-brands fa-php" aria-hidden="true"></i></div>
+                    <div class="p-6">
+                        <h3 class="mb-2 text-base font-semibold">Blog Title 1</h3>
+                        <p class="mb-4 text-sm text-gray-600">Blog description 1</p>
+                        <a class="text-sm text-violet-600 hover:text-violet-800" href="#">Read More</a>
+                    </div>
+                </article>
+                <article class="overflow-hidden rounded-xl border border-gray-100 bg-white">
+                    <div class="grid min-h-[150px] place-items-center bg-purple-950 text-4xl font-bold text-white"><i class="fa-brands fa-php" aria-hidden="true"></i></div>
+                    <div class="p-6">
+                        <h3 class="mb-2 text-base font-semibold">Blog Title 1</h3>
+                        <p class="mb-4 text-sm text-gray-600">Blog description 1</p>
+                        <a class="text-sm text-violet-600 hover:text-violet-800" href="#">Read More</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="px-[2%] py-16" id="contact">
+            <div class="mb-10 text-center">
+                <h2 class="text-2xl font-bold">Get In Touch</h2>
+                <span class="mx-auto mt-3 block h-0.5 w-12 bg-indigo-600"></span>
+            </div>
+            <div class="grid grid-cols-1 gap-6 xl:grid-cols-[1.1fr_1fr]">
+                <form class="flex flex-col gap-3">
+                    <label class="text-sm" for="name">Subject</label>
+                    <input class="w-full border border-gray-200 bg-white p-3 text-sm outline-none focus:border-violet-600" type="text" id="name" placeholder="Name" required>
+                    <label class="text-sm" for="message">Message</label>
+                    <textarea class="h-24 w-full resize-y border border-gray-200 bg-white p-3 text-sm outline-none focus:border-violet-600" id="message" placeholder="Message" required></textarea>
+                    <button class="cursor-pointer rounded-full bg-white p-3 text-violet-600 transition-colors hover:bg-violet-600 hover:text-white" type="submit">Send Message</button>
+                </form>
+                <div class="grid grid-cols-1 gap-3">
+                    <div class="flex items-center gap-4 rounded-xl border border-gray-100 bg-white p-5">
+                        <div class="text-2xl text-purple-950"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+                        <div><h3 class="mb-1 text-sm font-semibold">Email</h3><p class="text-sm text-gray-600">Gobi@example.com</p></div>
+                    </div>
+                    <div class="flex items-center gap-4 rounded-xl border border-gray-100 bg-white p-5">
+                        <div class="text-2xl text-purple-950"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+                        <div><h3 class="mb-1 text-sm font-semibold">Email</h3><p class="text-sm text-gray-600">Gobi@example.com</p></div>
+                    </div>
+                    <div class="flex items-center gap-4 rounded-xl border border-gray-100 bg-white p-5">
+                        <div class="text-2xl text-purple-950"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+                        <div><h3 class="mb-1 text-sm font-semibold">Email</h3><p class="text-sm text-gray-600">Gobi@example.com</p></div>
+                    </div>
+                    <div class="flex items-center gap-4 rounded-xl border border-gray-100 bg-white p-5">
+                        <div class="text-2xl text-purple-950"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+                        <div><h3 class="mb-1 text-sm font-semibold">Email</h3><p class="text-sm text-gray-600">Gobi@example.com</p></div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 flex justify-center gap-4 text-xl text-blue-600">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-purple-950 px-6 py-7 text-center text-white">
+        <p class="text-xs leading-relaxed">© 2026 Gobikashan. All rights reserved.</p>
+        <p class="text-xs leading-relaxed">Designed by Gobikashan</p>
+    </footer>
+</body>
+</html>
